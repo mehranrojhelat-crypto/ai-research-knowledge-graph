@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*
+data/processed/*
+data/graphs/*
+data/benchmark/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/graphs/.gitkeep
+!data/benchmark/.gitkeep
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
