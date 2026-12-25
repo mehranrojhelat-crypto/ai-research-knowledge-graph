@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 requests>=2.31
 python-dotenv>=1.0
 pandas>=2.1
@@ -11,3 +12,22 @@ streamlit>=1.32
 pytest>=8.0
 torch>=2.2
 torch-geometric>=2.5
+=======
+pandas
+numpy
+requests
+python-dotenv
+sqlalchemy
+psycopg[binary]
+tqdm
+scikit-learn
+networkx
+matplotlib
+seaborn
+spacy
+transformers
+sentence-transformers
+streamlit
+jupyter
+pytest
+>>>>>>> d91a03bdde74249907e22f28233363691144465a

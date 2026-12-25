@@ -1,10 +1,15 @@
 .venv/
 __pycache__/
+<<<<<<< HEAD
 *.py[cod]
 .env
 .pytest_cache/
 .ipynb_checkpoints/
 logs/
+=======
+*.pyc
+.env
+>>>>>>> d91a03bdde74249907e22f28233363691144465a
 data/raw/*
 data/processed/*
 data/graphs/*
@@ -13,3 +18,9 @@ data/benchmark/*
 !data/processed/.gitkeep
 !data/graphs/.gitkeep
 !data/benchmark/.gitkeep
+<<<<<<< HEAD
+=======
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+>>>>>>> d91a03bdde74249907e22f28233363691144465a
