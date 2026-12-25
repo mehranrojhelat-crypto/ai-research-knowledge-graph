@@ -1,0 +1,13 @@
+requests>=2.31
+python-dotenv>=1.0
+pandas>=2.1
+numpy>=1.26
+sqlalchemy>=2.0
+tqdm>=4.66
+scikit-learn>=1.4
+networkx>=3.2
+matplotlib>=3.8
+streamlit>=1.32
+pytest>=8.0
+torch>=2.2
+torch-geometric>=2.5
